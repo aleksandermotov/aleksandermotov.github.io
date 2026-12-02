@@ -1,0 +1,65 @@
+.p1 {
+    font-style: italic;
+    text-align: right;
+}
+.p2 {
+    text-decoration: line-through;
+    text-transform: uppercase;
+}
+.p3 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+.p4 {
+    font-weight: bold;
+    text-shadow: -2px 2px 2px green;
+}
+.bloque_principal {
+    display: inline-flex;
+}
+.bloque {
+    display: inline-block;
+    width: 400px;
+    height: 200px; 
+    border-radius: 10px;
+}
+div p {
+    font-weight: bold;
+}
+a {
+    color: white;
+}
+.bloque1 {
+    background-color: oldlace;
+}
+.bloque2 {
+    background-color: aquamarine;
+}
+.bloque3 {
+    background-color: mediumpurple;
+}
+.bloque1 a {
+    display: inline-block;
+}
+.bloque2 a {
+    display: block;
+}
+.bloque1 a, .bloque2 a {
+    width: 100px;
+    height: 50px;
+    background-color: green;
+}
+.bloque1 a:first-of-type, .bloque2 a:first-of-type {
+    background-color: red;
+}
+.bloque1 a:last-of-type, .bloque2 a:last-of-type {
+    background-color: blue;
+}
+.bloque3 a {
+    text-decoration: none;
+}
+.bloque3 a:hover {
+    font-weight: bold;
+    color: yellow;
+    text-shadow: 1px 1px 1px white;
+}
