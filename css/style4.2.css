@@ -1,0 +1,13 @@
+div {
+  hieght: 200px,
+  width: 200px,
+  background-image: href="../img/ejemploCSS_2.png"
+}
+img {
+  height: 50px,
+  width: 50px
+}
+.bloque1 {
+  borde: solid 2px red,
+  
+}
