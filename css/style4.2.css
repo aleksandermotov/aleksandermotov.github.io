@@ -1,7 +1,7 @@
 div {
   hieght: 200px,
   width: 200px,
-  background-image: href="../img/ejemploCSS_2.png"
+  background-image: url('../img/ejemploCSS_2.png')
 }
 img {
   height: 50px,
@@ -9,5 +9,20 @@ img {
 }
 .bloque1 {
   borde: solid 2px red,
-  
+  background-repeat: no-repeat
+}
+.bloque1 {
+  borde: solid 2px red,
+  background-repeat: no-repeat,
+  background-position: center
+}
+.bloque2 {
+  borde: solid 1px blue,
+  background-repeat: repeat-x,
+  background-position: down
+}
+.bloque1 {
+  borde: solid 1px green,
+  background-repeat: repeat-y,
+  background-position: right
 }
