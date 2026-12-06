@@ -1,5 +1,5 @@
 div {
-  hieght: 200px;
+  height: 200px;
   width: 200px;
   background-image: url('../img/ejemploCSS_2.png');
   background-size: 50px 50px
@@ -12,7 +12,7 @@ div {
 .bloque2 {
   border: solid 1px blue;
   background-repeat: repeat-x;
-  background-position: down
+  background-position: bottom
 }
 .bloque3 {
   border: solid 1px green;
