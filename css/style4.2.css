@@ -12,10 +12,10 @@ div {
 .bloque2 {
   border: solid 1px blue;
   background-repeat: repeat-x;
-  background-position: bottom
+  background-position: left bottom
 }
 .bloque3 {
   border: solid 1px green;
   background-repeat: repeat-y;
-  background-position: right
+  background-position: right up
 }
