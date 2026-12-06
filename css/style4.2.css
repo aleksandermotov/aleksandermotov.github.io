@@ -5,10 +5,6 @@ div {
   background-size: 50px 50px
 }
 .bloque1 {
-  borde: solid 2px red;
-  background-repeat: no-repeat
-}
-.bloque1 {
   border: solid 2px red;
   background-repeat: no-repeat;
   background-position: center
