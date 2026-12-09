@@ -1,0 +1,17 @@
+#t1 {
+    width: 50%;
+    border: 1px solid black;
+    align-items: center;
+    margin: auto;
+}
+.columna {
+    display: block;
+    padding: 2px;
+}
+.campo {
+    display: inline-block;
+    border: 1px solid black;
+    padding: 10px;
+    width: 32.7%;
+    box-sizing: border-box;
+}
