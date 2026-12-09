@@ -31,12 +31,18 @@ a {
 }
 .bloque1 {
     background-color: oldlace;
+    background-image: url('../img/logo.png');
+    background-size: cover;
 }
 .bloque2 {
     background-color: aquamarine;
+    background-image: url('../img/logo.png');
+    background-repeat: repeat;
 }
 .bloque3 {
     background-color: mediumpurple;
+    background-image: url('../img/logo.png');
+    background-size: contain;
 }
 .bloque1 a {
     display: inline-block;
