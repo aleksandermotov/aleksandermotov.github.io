@@ -37,6 +37,6 @@ div {
     visibility: hidden;
 }
 
-div div div:nth-child(odd) {
+body div div:nth-child(odd) {
     font-size: 30px;
 }
