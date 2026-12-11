@@ -1,0 +1,42 @@
+div {
+    padding: 10px;
+}
+.contenedor {
+    display: flex;
+    background-color: lightcyan;
+    height: 200px;
+    margin: auto;
+    border: 1px solid black;
+}
+
+#c1 div, #c2 div, #c3 div, #c4 div, #c5 div {
+    background-color: lightpink;
+}
+
+#c1 {
+    align-items: flex-start;
+}
+
+#c2 {
+    align-items: flex-end;
+}
+
+#c3 {
+    align-items: center;
+}
+
+#c4 {
+    align-items: baseline;
+}
+
+#c5 {
+    align-items: stretch
+}
+
+#c6 {
+    visibility: hidden;
+}
+
+div div div:nth-child(odd) {
+    font-size: 30px;
+}
