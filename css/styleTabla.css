@@ -1,9 +1,11 @@
 #t1  {
-    border-width:  1px;
+    border:  1px solid black;
     width: 50%;
-    align-items: center;
+    margin: auto;
+    margin-bottom: 10px;
 }   
 #t1 tr td {
+    border:  1px solid black;
     padding: 10px;
 }
 #t2 {
@@ -13,13 +15,13 @@
     margin: auto;
 }
 .columna {
-    display: block;
+    display: grid;
+    grid-template-columns: 20fr 40fr 40fr;
     padding: 2px;
+    gap: 2px;
 }
 .campo {
     display: inline-block;
     border: 1px solid black;
     padding: 10px;
-    width: 32.7%;
-    box-sizing: border-box;
 }
