@@ -1,0 +1,39 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(132, 95, 201);
+    color: white;
+}
+.titulo-tablero {
+    text-transform: uppercase;
+    color: yellow;
+}
+.aviso-norma {
+    font-weight: bold;
+}
+.lista-normas {
+    font-style: italic;
+}
+.franjas-horario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 15px;
+}
+.franja {
+    max-width: 100px;
+    background-color: white;
+    color: black;
+    border: 3px solid yellow;
+    text-align: center;
+    padding: 10px;
+}
+.pie-tablero {
+    text-align: center;
+    background-color: rgb(0, 26, 255);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    position: fixed;
+    left: 0px;
+    bottom: 0px;
+    width: 100%;
+}
